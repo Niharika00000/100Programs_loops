@@ -1,0 +1,41 @@
+//for loop
+
+//print multiplication table of 2
+
+class multiplication
+public static void main(String[] args){
+for(int i =1;i<=10;i++){
+System.out.println(2*i);
+}
+}
+
+
+//2 multiplication
+
+class Numbers1 {
+ static void main(String[] args) {
+for(int i=1;i<=10;i++){
+System.out.println(i);
+        }
+    }
+}
+
+//even number
+
+class Numbers2 {
+ public static void main(String[] args) {
+  for(int i=10;i>=1;i--){
+  System.out.println(i);
+        }
+    }
+}
+
+
+//odd number
+class Odd {
+public static void main(String[] args) {
+ for(int i=1;i<=19;i+=2){
+  System.out.println(i);
+        }
+    }
+}
